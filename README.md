@@ -4,14 +4,13 @@ A full-stack blog application built as a monorepo with three separate apps: a RE
 
 ---
 
-## Project Structure
+## Repositories
 
-```
-thought-blog/
-├── blog-window/       # Express/Node.js REST API
-├── blog-public/       # React frontend for public readers
-└── blog-admin/        # React frontend for blog authors
-```
+| App | Repo | Description |
+|---|---|---|
+| blog-window | [housemouse62/blog-windows](https://github.com/housemouse62/blog-windows) | Express/Node.js REST API |
+| blog-public | [housemouse62/blog-public](https://github.com/housemouse62/blog-public) | React frontend for public readers |
+| blog-admin | [housemouse62/blog-admin](https://github.com/housemouse62/blog-admin) | React frontend for blog authors |
 
 ---
 
